@@ -5,7 +5,7 @@ Entry repository for QSB Q1 2027
 
 1. **Create a GitHub account** if you do not already have one.
 2. **Make a copy of this repository** in your own GitHub account (this is called a fork).
-3. **Create a short profile page about yourself** using HTML/CSS or Python. Keep it around 100 words.
+3. **Create a short profile page about yourself** using HTML/CSS. Keep it around 100 words.
 4. **Use Gemini to help you build it** (if you want), and save the public share link of that chat.
 5. **Upload your file** to your copy of this repository.
 6. **Send your file back to the main repository** (this is called a pull request) and paste your Gemini chat link in the description.
